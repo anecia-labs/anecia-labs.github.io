@@ -4,315 +4,65 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>Drag2MD — Clip Web &amp; Email to Clean Markdown</title>
-  <meta name="description" content="Drag2MD is a local-first Chrome extension that converts selected webpage and webmail content into clean Markdown with YAML frontmatter, plus a built-in offline .md viewer and editor.">
-  <link rel="icon" type="image/png" href="icon128.png">
-  <link rel="stylesheet" href="styles.css">
+  <title>ANECIA Labs — Software &amp; Browser Extensions</title>
+  <meta name="description" content="Official product hub for ANECIA Labs browser extensions and productivity tools.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --border: #334155;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #3b82f6;
+      }
+    }
+    body {
+      margin: 0;
+      min-block-size: 100dvh;
+      display: grid;
+      place-items: center;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      padding: 1.5rem;
+    }
+    main {
+      inline-size: min(100%, 640px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+    h1 { margin: 0 0 0.5rem; font-size: 1.75rem; }
+    h2 { margin: 1.5rem 0 0.5rem; font-size: 1.125rem; }
+    p { margin: 0 0 1rem; color: var(--muted); }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    ul { margin: 0; padding-inline-start: 1.25rem; display: grid; gap: 0.5rem; }
+    footer { margin-block-start: 1.75rem; font-size: 0.875rem; color: var(--muted); }
+  </style>
 </head>
-<body data-page="home">
-  <a href="#main-content" class="skip-link" data-i18n="skip_to_main">Skip to main content</a>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand">
-        <img src="icon128.png" alt="" width="32" height="32">
-        <span>Drag2MD</span>
-      </a>
-      <div class="header-actions">
-        <nav aria-label="Primary">
-          <ul class="nav-list">
-            <li><a class="nav-link" href="#features" data-i18n="nav_features">Features</a></li>
-            <li><a class="nav-link" href="#how-it-works" data-i18n="nav_how">How It Works</a></li>
-            <li><a class="nav-link" href="#pricing" data-i18n="nav_pricing">Pricing</a></li>
-            <li><a class="nav-link" href="privacy.html" data-i18n="nav_privacy">Privacy</a></li>
-            <li><a class="nav-link" href="#support" data-i18n="nav_support">Support</a></li>
-          </ul>
-        </nav>
-        <label for="lang-select" class="visually-hidden" data-i18n="lang_label">Language</label>
-        <select id="lang-select" class="lang-select">
-          <option value="en">English</option>
-          <option value="ko">한국어</option>
-          <option value="ja">日本語</option>
-          <option value="zh-CN">简体中文</option>
-          <option value="zh-TW">繁體中文</option>
-          <option value="es">Español</option>
-          <option value="de">Deutsch</option>
-          <option value="fr">Français</option>
-          <option value="pt-BR">Português (Brasil)</option>
-          <option value="ru">Русский</option>
-        </select>
-      </div>
-    </div>
-  </header>
-
+<body>
   <main>
-    <section class="section">
-      <div class="container hero-grid">
-        <div>
-          <p class="eyebrow" data-i18n="hero_eyebrow">Chrome Extension · 100% Local &amp; Offline-First</p>
-          <h1 id="main-content" tabindex="-1" data-i18n="hero_title">Clip Web &amp; Email to Clean Markdown</h1>
-          <p class="lead" data-i18n="hero_lead">
-            Turn any highlighted webpage, table, code block, or webmail thread into structured Markdown with YAML frontmatter — and read or edit local .md files right inside Chrome.
-          </p>
-          <div class="cta-group">
-            <a
-              class="btn btn-primary"
-              href="https://buy.polar.sh/polar_cl_uVRwBCqts6Wm747HxmUOT6T4JQObKmqxQOK3738dR5o"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-i18n="hero_cta_buy"
-            >
-              Get Drag2MD Pro — $9 Early-Bird
-            </a>
-            <a
-              class="btn btn-secondary"
-              href="https://polar.sh/anecia/portal/request"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-i18n="hero_cta_portal"
-            >
-              Manage / Restore License
-            </a>
-          </div>
-          <p class="meta-note" data-i18n="hero_meta_note">
-            Unlimited free core features with zero network requests. Optional one-time Pro license supports up to 5 device activations.
-          </p>
-        </div>
-
-        <aside class="preview-window" aria-label="Sample Markdown output generated by Drag2MD" data-i18n-aria="preview_aria">
-          <div class="preview-bar">
-            <span class="preview-dots" aria-hidden="true">
-              <span class="preview-dot"></span>
-              <span class="preview-dot"></span>
-              <span class="preview-dot"></span>
-            </span>
-            <span>clipped-article.md</span>
-          </div>
-          <pre class="preview-code"><code><span class="token-muted">---</span>
-<span class="token-key">title:</span> "Quarterly Engineering Notes"
-<span class="token-key">source:</span> "https://example.com/notes"
-<span class="token-key">clipped_at:</span> "2026-12-01T09:30:00+09:00"
-<span class="token-key">tags:</span> [research, notes]
-<span class="token-muted">---</span>
-
-<span class="token-heading"># Quarterly Engineering Notes</span>
-
-<span data-i18n="preview_line_1">- Preserves headings, tables, and fenced code blocks</span>
-<span data-i18n="preview_line_2">- Strips tracking pixels and nested webmail layout tables</span>
-<span data-i18n="preview_line_3">- Opens instantly in the built-in Side Panel or Split Editor</span></code></pre>
-        </aside>
-      </div>
-    </section>
-
-    <section id="features" class="section section-bordered">
-      <div class="container">
-        <h2 data-i18n="features_heading">Everything you need for clean Markdown capture</h2>
-        <p class="section-intro" data-i18n="features_intro">
-          Drag2MD separates generous free clipping and reading tools from optional Pro workflow upgrades for heavy note-takers and PKM users.
-        </p>
-
-        <div class="card-grid">
-          <article class="card">
-            <h3>
-              <span data-i18n="feat_1_title">Instant Selection to Markdown</span>
-              <span class="badge badge-free" data-i18n="badge_free">Free</span>
-            </h3>
-            <p class="text-muted" data-i18n="feat_1_desc">
-              Select text, tables, or code snippets, right-click Drag2MD, or press Alt+Shift+C, Alt+Shift+S, or Alt+Shift+M to copy, download, or preview.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>
-              <span data-i18n="feat_2_title">Built-in Reader &amp; Side Panel</span>
-              <span class="badge badge-free" data-i18n="badge_free">Free</span>
-            </h3>
-            <p class="text-muted" data-i18n="feat_2_desc">
-              Read clipped Markdown or single local .md files in a full tab or Chrome Side Panel with an auto-generated table of contents, code copy buttons, and light/dark themes.
-            </p>
-          </article>
-
-          <article class="card">
-            <h3>
-              <span data-i18n="feat_3_title">Local &amp; GitHub Raw Auto-Render</span>
-              <span class="badge badge-free" data-i18n="badge_free">Free</span>
-            </h3>
-            <p class="text-muted" data-i18n="feat_3_desc">
-              Automatically formats local .md files and raw Markdown URLs on GitHub and Gist into clean, readable typography — 100% locally in your browser.
-            </p>
-          </article>
-
-          <article class="card card-pro">
-            <h3>
-              <span data-i18n="feat_4_title">Webmail Cleanup Filter</span>
-              <span class="badge badge-pro" data-i18n="badge_pro">Pro</span>
-            </h3>
-            <p class="text-muted" data-i18n="feat_4_desc">
-              Strips hidden preheaders, 1px tracking pixels, and nested layout tables from newsletters and email threads while keeping reply quotes and real data tables intact.
-            </p>
-          </article>
-
-          <article class="card card-pro">
-            <h3>
-              <span data-i18n="feat_5_title">Custom YAML Templates</span>
-              <span class="badge badge-pro" data-i18n="badge_pro">Pro</span>
-            </h3>
-            <p class="text-muted" data-i18n="feat_5_desc">
-              Pick Obsidian PKM or developer blog presets, define custom YAML frontmatter properties, customize filename patterns, and include frontmatter on clipboard copy.
-            </p>
-          </article>
-
-          <article class="card card-pro">
-            <h3>
-              <span data-i18n="feat_6_title">Folder Explorer &amp; Vector PDF</span>
-              <span class="badge badge-pro" data-i18n="badge_pro">Pro</span>
-            </h3>
-            <p class="text-muted" data-i18n="feat_6_desc">
-              Browse an entire local notes folder in the sidebar, edit in a live split view, save back directly with Cmd/Ctrl+S, or export crisp light-themed vector PDFs.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="how-it-works" class="section section-bordered">
-      <div class="container">
-        <h2 data-i18n="how_heading">How it works</h2>
-        <p class="section-intro" data-i18n="how_intro">
-          Start clipping immediately with zero account creation. Upgrade only if you want Pro automation and local vault editing.
-        </p>
-
-        <ol class="steps-grid">
-          <li class="card">
-            <span class="step-num" aria-hidden="true">1</span>
-            <h3 data-i18n="step_1_title">Highlight &amp; Clip</h3>
-            <p class="text-muted" data-i18n="step_1_desc">
-              Drag to select content on any webpage or webmail message, then right-click Drag2MD or trigger a keyboard shortcut.
-            </p>
-          </li>
-          <li class="card">
-            <span class="step-num" aria-hidden="true">2</span>
-            <h3 data-i18n="step_2_title">Read &amp; Edit Offline</h3>
-            <p class="text-muted" data-i18n="step_2_desc">
-              Preview in the Side Panel, download as a .md file with YAML frontmatter, or open local Markdown files right in Chrome.
-            </p>
-          </li>
-          <li class="card">
-            <span class="step-num" aria-hidden="true">3</span>
-            <h3 data-i18n="step_3_title">Optional Pro Activation</h3>
-            <p class="text-muted" data-i18n="step_3_desc">
-              Purchase a lifetime license via Polar, paste your license key inside the extension popup, and unlock Pro across up to 5 devices.
-            </p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="pricing" class="section section-bordered">
-      <div class="container">
-        <h2 data-i18n="pricing_heading">Simple, one-time pricing</h2>
-        <p class="section-intro" data-i18n="pricing_intro">
-          No mandatory subscriptions. Pay once during Early-Bird launch and keep Pro features with self-service device management.
-        </p>
-
-        <div class="pricing-grid">
-          <article class="card price-card">
-            <div>
-              <h3>
-                <span data-i18n="plan_free_title">Drag2MD Free</span>
-                <span class="badge badge-free" data-i18n="plan_free_badge">Always Free</span>
-              </h3>
-              <div class="price-row">
-                <span class="price-amount">$0</span>
-              </div>
-              <ul class="feature-list">
-                <li data-i18n="plan_free_li_1">Unlimited selection-to-Markdown copy &amp; .md save</li>
-                <li data-i18n="plan_free_li_2">Built-in Markdown Viewer &amp; Chrome Side Panel</li>
-                <li data-i18n="plan_free_li_3">Local .md &amp; GitHub Raw auto-renderer</li>
-                <li data-i18n="plan_free_li_4">Basic YAML frontmatter &amp; 10-language UI</li>
-                <li data-i18n="plan_free_li_5">100% offline with zero network requests</li>
-              </ul>
-            </div>
-            <div>
-              <a class="btn btn-secondary" href="#how-it-works" data-i18n="plan_free_cta">Included in Extension</a>
-            </div>
-          </article>
-
-          <article class="card card-pro price-card">
-            <div>
-              <h3>
-                <span data-i18n="plan_pro_title">Drag2MD Pro</span>
-                <span class="badge badge-pro" data-i18n="plan_pro_badge">Early-Bird Lifetime</span>
-              </h3>
-              <div class="price-row">
-                <span class="price-amount">$9</span>
-                <span class="price-original" aria-label="Regular price $15" data-i18n-aria="plan_pro_regular_aria">$15</span>
-                <span class="text-muted" data-i18n="plan_pro_once">one-time payment</span>
-              </div>
-              <ul class="feature-list">
-                <li data-i18n="plan_pro_li_1">Everything in Free, plus:</li>
-                <li data-i18n="plan_pro_li_2">Webmail Cleanup Filter for newsletters &amp; threads</li>
-                <li data-i18n="plan_pro_li_3">Custom YAML Frontmatter Templates &amp; filename rules</li>
-                <li data-i18n="plan_pro_li_4">Local Folder Explorer, Split Editor &amp; Cmd/Ctrl+S save</li>
-                <li data-i18n="plan_pro_li_5">One-Click Vector PDF Export</li>
-                <li data-i18n="plan_pro_li_6">Up to 5 device activations &amp; self-service Portal reset</li>
-              </ul>
-            </div>
-            <div class="cta-group">
-              <a
-                class="btn btn-primary"
-                href="https://buy.polar.sh/polar_cl_uVRwBCqts6Wm747HxmUOT6T4JQObKmqxQOK3738dR5o"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-i18n="plan_pro_cta"
-              >
-                Buy Lifetime License — $9
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="support" class="section section-bordered">
-      <div class="container">
-        <div class="card">
-          <h2 data-i18n="support_heading">Support, License Recovery &amp; Privacy</h2>
-          <p class="text-muted" data-i18n="support_intro">
-            Need help with Drag2MD, lost your license key, or want to deactivate an old computer?
-          </p>
-          <ul class="feature-list">
-            <li>
-              <strong data-i18n="support_email_label">Support Email:</strong>
-              <a href="mailto:anecia.shop@gmail.com">anecia.shop@gmail.com</a>
-            </li>
-            <li>
-              <strong data-i18n="support_portal_label">Customer Portal (Restore Key / Manage Devices):</strong>
-              <a href="https://polar.sh/anecia/portal/request" target="_blank" rel="noopener noreferrer">
-                https://polar.sh/anecia/portal/request
-              </a>
-            </li>
-            <li>
-              <strong data-i18n="support_privacy_label">Privacy Policy:</strong>
-              <a href="privacy.html" data-i18n="support_privacy_link">Read the English &amp; Korean Privacy Policy</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
+    <h1>ANECIA Labs</h1>
+    <p>Independent developer studio building local-first browser extensions and productivity tools.</p>
+    <h2>Products</h2>
+    <ul>
+      <li><a href="./drag2md/"><strong>Drag2MD</strong></a> — Clip web &amp; email selections to clean Markdown with an offline .md viewer &amp; editor (<a href="./drag2md/privacy.html">Privacy Policy</a>)</li>
+    </ul>
+    <footer>
+      Contact: <a href="mailto:anecia.shop@gmail.com">anecia.shop@gmail.com</a>
+    </footer>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="meta-note">&copy; 2026 ANECIA Labs · Drag2MD</p>
-      <div class="footer-links">
-        <a href="privacy.html" data-i18n="footer_privacy">Privacy Policy</a>
-        <a href="https://polar.sh/anecia/portal/request" target="_blank" rel="noopener noreferrer" data-i18n="footer_portal">Customer Portal</a>
-        <a href="mailto:anecia.shop@gmail.com">anecia.shop@gmail.com</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="i18n.js" defer></script>
 </body>
 </html>
