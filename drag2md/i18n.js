@@ -34,6 +34,7 @@
       hero_title: 'Clip Web & Email into AI-Ready Markdown',
       hero_lead:
         'Save any highlighted webpage, table, code block, or webmail thread as clean Markdown — the format AI understands best. Send structured notes straight to ChatGPT, Claude, Gemini, NotebookLM, or Obsidian, and read or edit local .md files offline in Chrome.',
+      hero_cta_install: 'Add to Chrome — Free',
       hero_cta_buy: 'Get Drag2MD Pro — $9 Early-Bird',
       hero_cta_portal: 'Manage / Restore License',
       hero_meta_note:
@@ -90,7 +91,7 @@
       plan_free_li_3: 'Local .md & GitHub Raw auto-renderer',
       plan_free_li_4: 'Basic YAML frontmatter & 10-language UI',
       plan_free_li_5: '100% offline with zero network requests',
-      plan_free_cta: 'Included in Extension',
+      plan_free_cta: 'Install Free on Chrome Web Store',
 
       plan_pro_title: 'Drag2MD Pro',
       plan_pro_badge: 'Early-Bird Lifetime',
@@ -141,6 +142,7 @@
       hero_title: 'AI가 가장 잘 이해하는 Markdown으로 바로 저장',
       hero_lead:
         '드래그한 웹페이지, 표, 코드 블록, 웹메일 본문을 AI가 가장 정확하게 읽는 깔끔한 Markdown 파일로 저장하세요. ChatGPT, Claude, Gemini, NotebookLM, Obsidian에 바로 보내고, Chrome 안에서 로컬 .md 파일을 오프라인으로 읽고 편집할 수 있습니다.',
+      hero_cta_install: 'Chrome에 무료로 추가',
       hero_cta_buy: 'Drag2MD Pro 구매 — 얼리버드 $9',
       hero_cta_portal: '라이선스 복원 / 기기 관리',
       hero_meta_note:
@@ -197,7 +199,7 @@
       plan_free_li_3: '로컬 .md 및 GitHub Raw 자동 렌더링',
       plan_free_li_4: '기본 YAML Frontmatter & 10개국어 UI 지원',
       plan_free_li_5: '외부 네트워크 요청 0건의 100% 오프라인 동작',
-      plan_free_cta: '확장 프로그램에 기본 포함',
+      plan_free_cta: 'Chrome 웹 스토어에서 무료 설치',
 
       plan_pro_title: 'Drag2MD Pro',
       plan_pro_badge: '얼리버드 평생 소장',
@@ -248,6 +250,7 @@
       hero_title: 'WebやメールをAIが最も理解しやすいMarkdownへ',
       hero_lead:
         '選択したWebページ、表、コードブロック、WebメールをAIが最も正確に読み取れるクリーンなMarkdownとして保存できます。ChatGPT、Claude、Gemini、NotebookLM、Obsidianへそのまま送り、Chrome内でローカル.mdファイルをオフライン閲覧・編集しましょう。',
+      hero_cta_install: 'Chrome に無料で追加',
       hero_cta_buy: 'Drag2MD Pro を購入 — 早割 $9',
       hero_cta_portal: 'ライセンス管理 / 復元',
       hero_meta_note:
@@ -304,7 +307,7 @@
       plan_free_li_3: 'ローカル.md・GitHub Rawの自動レンダリング',
       plan_free_li_4: '基本YAML Frontmatter＆10言語UI対応',
       plan_free_li_5: '外部通信ゼロの100%オフライン動作',
-      plan_free_cta: '拡張機能に標準搭載',
+      plan_free_cta: 'Chrome ウェブストアで無料インストール',
 
       plan_pro_title: 'Drag2MD Pro',
       plan_pro_badge: '早割ライフタイム',
@@ -355,6 +358,7 @@
       hero_title: '将网页与邮件转为 AI 最易理解的 Markdown',
       hero_lead:
         '将划选的网页内容、表格、代码块或网页邮件保存为结构清晰的 Markdown——这正是 AI 大模型理解效果最佳的格式。可直接发送给 ChatGPT、Claude、Gemini、NotebookLM 或 Obsidian，并在 Chrome 中离线阅读与编辑本地 .md 文件。',
+      hero_cta_install: '免费添加到 Chrome',
       hero_cta_buy: '获取 Drag2MD Pro — 早鸟价 $9',
       hero_cta_portal: '管理 / 恢复许可证',
       hero_meta_note:
@@ -411,7 +415,7 @@
       plan_free_li_3: '本地 .md 与 GitHub Raw 自动渲染',
       plan_free_li_4: '基础 YAML Frontmatter 与 10 种语言界面',
       plan_free_li_5: '100% 离线运行，零网络请求',
-      plan_free_cta: '扩展程序已默认包含',
+      plan_free_cta: '在 Chrome 应用商店免费安装',
 
       plan_pro_title: 'Drag2MD Pro',
       plan_pro_badge: '早鸟终身版',
@@ -462,6 +466,7 @@
       hero_title: '將網頁與郵件轉為 AI 最懂的 Markdown',
       hero_lead:
         '將反白的網頁文章、表格、程式碼區塊或網頁郵件存成乾淨的 Markdown——這正是 AI 模型最容易精準理解的格式。可直接傳送給 ChatGPT、Claude、Gemini、NotebookLM 或 Obsidian，並在 Chrome 內離線閱讀或編輯本地 .md 檔案。',
+      hero_cta_install: '免費加到 Chrome',
       hero_cta_buy: '取得 Drag2MD Pro — 早鳥價 $9',
       hero_cta_portal: '管理 / 復原授權',
       hero_meta_note:
@@ -518,7 +523,7 @@
       plan_free_li_3: '本地 .md 與 GitHub Raw 自動渲染',
       plan_free_li_4: '基本 YAML Frontmatter 與 10 種語言介面',
       plan_free_li_5: '100% 離線運作且零網路請求',
-      plan_free_cta: '擴充功能已內建',
+      plan_free_cta: '前往 Chrome 線上應用程式商店免費安裝',
 
       plan_pro_title: 'Drag2MD Pro',
       plan_pro_badge: '早鳥終身版',
@@ -569,6 +574,7 @@
       hero_title: 'Convierte web y correo en Markdown listo para IA',
       hero_lead:
         'Guarda cualquier página web, tabla, bloque de código o hilo de correo en Markdown limpio — el formato que mejor entiende la IA. Envíalo directo a ChatGPT, Claude, Gemini, NotebookLM u Obsidian, y lee o edita archivos .md locales en Chrome.',
+      hero_cta_install: 'Añadir a Chrome — Gratis',
       hero_cta_buy: 'Obtener Drag2MD Pro — $9 lanzamiento',
       hero_cta_portal: 'Gestionar / Restaurar licencia',
       hero_meta_note:
@@ -625,7 +631,7 @@
       plan_free_li_3: 'Renderizado automático de .md locales y GitHub Raw',
       plan_free_li_4: 'YAML frontmatter básico e interfaz en 10 idiomas',
       plan_free_li_5: '100% sin conexión y cero peticiones de red',
-      plan_free_cta: 'Incluido en la extensión',
+      plan_free_cta: 'Instalar gratis en Chrome Web Store',
 
       plan_pro_title: 'Drag2MD Pro',
       plan_pro_badge: 'Vitalicia lanzamiento',
@@ -676,6 +682,7 @@
       hero_title: 'Web & E-Mails als KI-fertiges Markdown sichern',
       hero_lead:
         'Speichere markierte Webseiten, Tabellen, Codeblöcke oder E-Mail-Threads als sauberes Markdown — das Format, das KI am besten versteht. Direkt nutzbar in ChatGPT, Claude, Gemini, NotebookLM oder Obsidian, plus lokalem Offline-.md-Editor in Chrome.',
+      hero_cta_install: 'Kostenlos zu Chrome hinzufügen',
       hero_cta_buy: 'Drag2MD Pro holen — $9 Early-Bird',
       hero_cta_portal: 'Lizenz verwalten / wiederherstellen',
       hero_meta_note:
@@ -732,7 +739,7 @@
       plan_free_li_3: 'Auto-Rendering für lokale .md & GitHub Raw',
       plan_free_li_4: 'Basis-YAML-Frontmatter & UI in 10 Sprachen',
       plan_free_li_5: '100% offline ohne Netzwerkanfragen',
-      plan_free_cta: 'In Erweiterung enthalten',
+      plan_free_cta: 'Kostenlos im Chrome Web Store installieren',
 
       plan_pro_title: 'Drag2MD Pro',
       plan_pro_badge: 'Early-Bird Lifetime',
@@ -783,6 +790,7 @@
       hero_title: 'Capturez le web et vos e-mails en Markdown prêt pour l’IA',
       hero_lead:
         'Enregistrez toute page web, tableau, bloc de code ou fil de messagerie en Markdown structuré — le format que l’IA comprend le mieux. Envoyez vos notes vers ChatGPT, Claude, Gemini, NotebookLM ou Obsidian, et éditez vos fichiers .md hors ligne dans Chrome.',
+      hero_cta_install: 'Ajouter à Chrome — Gratuit',
       hero_cta_buy: 'Obtenir Drag2MD Pro — $9 lancement',
       hero_cta_portal: 'Gérer / Restaurer la licence',
       hero_meta_note:
@@ -839,7 +847,7 @@
       plan_free_li_3: 'Rendu auto des fichiers .md locaux et GitHub Raw',
       plan_free_li_4: 'YAML frontmatter de base et interface en 10 langues',
       plan_free_li_5: '100% hors ligne sans aucune requête réseau',
-      plan_free_cta: 'Inclus dans l’extension',
+      plan_free_cta: 'Installer gratuitement sur le Chrome Web Store',
 
       plan_pro_title: 'Drag2MD Pro',
       plan_pro_badge: 'À vie · Lancement',
@@ -890,6 +898,7 @@
       hero_title: 'Converta páginas e e-mails em Markdown pronto para IA',
       hero_lead:
         'Salve qualquer seleção de página, tabela, código ou e-mail em Markdown limpo — o formato que a IA entende melhor. Envie notas estruturadas direto para ChatGPT, Claude, Gemini, NotebookLM ou Obsidian e edite arquivos .md locais offline no Chrome.',
+      hero_cta_install: 'Adicionar ao Chrome — Grátis',
       hero_cta_buy: 'Obter Drag2MD Pro — $9 lançamento',
       hero_cta_portal: 'Gerenciar / Restaurar licença',
       hero_meta_note:
@@ -946,7 +955,7 @@
       plan_free_li_3: 'Renderização automática de .md locais e GitHub Raw',
       plan_free_li_4: 'YAML frontmatter básico e interface em 10 idiomas',
       plan_free_li_5: '100% offline com zero requisições de rede',
-      plan_free_cta: 'Incluído na extensão',
+      plan_free_cta: 'Instalar grátis na Chrome Web Store',
 
       plan_pro_title: 'Drag2MD Pro',
       plan_pro_badge: 'Vitalício · Lançamento',
@@ -997,6 +1006,7 @@
       hero_title: 'Сохраняйте веб и письма в Markdown для ИИ',
       hero_lead:
         'Сохраняйте выделенные статьи, таблицы, блоки кода и письма в чистый Markdown — формат, который ИИ понимает точнее всего. Отправляйте готовые .md-файлы прямо в ChatGPT, Claude, Gemini, NotebookLM или Obsidian и редактируйте их офлайн в Chrome.',
+      hero_cta_install: 'Установить в Chrome — Бесплатно',
       hero_cta_buy: 'Купить Drag2MD Pro — $9 (Early-Bird)',
       hero_cta_portal: 'Управление / Восстановление ключа',
       hero_meta_note:
@@ -1053,7 +1063,7 @@
       plan_free_li_3: 'Авторендер локальных .md и GitHub Raw',
       plan_free_li_4: 'Базовый YAML frontmatter и интерфейс на 10 языках',
       plan_free_li_5: '100% офлайн без единого сетевого запроса',
-      plan_free_cta: 'Включено в расширение',
+      plan_free_cta: 'Установить бесплатно из Chrome Web Store',
 
       plan_pro_title: 'Drag2MD Pro',
       plan_pro_badge: 'Пожизненная · Early-Bird',
